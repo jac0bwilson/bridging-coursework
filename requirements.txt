@@ -1,5 +1,5 @@
 Django~=2.2.4
-markdown==3.2.1
+markdown==3.8.1
 django-bleach
 selenium
 python-dotenv
